@@ -5,7 +5,7 @@ design: storage models, data pipelines, and the math underneath. Heading for CS,
 Former competitive cyclist, which is where some projects started.
 
 ## Selected projects
-- **[GPX-to-FIT converter](link)** – realistic non-uniform pacing from elevation data;
+- **[GPX-to-FIT converter](https://github.com/martin-iflap/GPX_to_FIT)** – realistic non-uniform pacing from elevation data;
   runs fully client-side via Pyodide, no backend.
 - **[DataTracker](https://github.com/martin-iflap/DataTracker)** – git-like versioning
   for datasets: SHA-256 content-addressable storage with deduplication, SQLite metadata,
